@@ -19,8 +19,8 @@ A single-page React app that demonstrates all 7 hooks in one working
 
 `src/context/ThemeContext.jsx` holds `theme` (`"light"` / `"dark"`) and a
 `toggleTheme` function. Any component can read/change it via
-`useContext(ThemeContext)` — no prop drilling. Click **"🌙 Dark Mode" /
-"☀️ Light Mode"** in the top bar to see it switch live.
+`useContext(ThemeContext)` — no prop drilling. Click **"Dark Mode" /
+" Light Mode"** in the top bar to see it switch live.
 
 ## Run it
 
